@@ -7,4 +7,4 @@ Pushed to master on 4/25/2016.  The latest commit (bd45350), contains code to cl
 * Run: db.visualizations.remove({})
 * Run: db.analytics.remove({})
 * Exit from the mongo shell
-* Run: npm db-fill 
+* Run: npm run-script db-fill 
