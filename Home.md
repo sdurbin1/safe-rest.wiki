@@ -2,6 +2,7 @@
 
 Don't follow these instructions yet.
 db.analyticparams.drop()
+db.fields.drop()
 
 ###  Release Notes 4/25/2016
 
