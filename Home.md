@@ -1,8 +1,15 @@
-### Release Notes TBD 
+### Release Notes 4/26/2016
 
-Don't follow these instructions yet.
-db.analyticparams.drop()
-db.fields.drop()
+Pushed to master on 4/26/2016.  This commit contains two changes to the data models which will require you to do some database cleanup.  Do the following after pulling:
+
+* Go into the mongo shell
+* Run: use safe
+* Run: db.analyticparams.drop()
+* Run: db.fields.drop()
+* Exit from the mongo shell
+* Run: npm run-script db-fill 
+
+This release may break the current functionality related to "fields".  To get fields for a datasource, you will now have to query that datasource, and grab the fields.  Instead of doing GET /sources/:sourceId/fields, you will have to do GET /sources/:sourceId, which will return json that contains a "fields" array.  If this doesn't work, and the GET /sources/:sourceId/fields method is needed, I'm open to adding that route back in (but left it out for consistency purposes.. i.e., do i add a custom route for every single field associated with every single object?)
 
 ###  Release Notes 4/25/2016
 
