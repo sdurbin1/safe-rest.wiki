@@ -1,6 +1,6 @@
 ### Release Notes 4/26/2016
 
-Pushed to master on 4/26/2016.  This commit contains two changes to the data models which will require you to do some database cleanup.  Do the following after pulling:
+Pushed to master on 4/26/2016.  Updates contains two changes to the data models which will require you to do some database cleanup.  Do the following after pulling:
 
 * Go into the mongo shell
 * Run: use safe
