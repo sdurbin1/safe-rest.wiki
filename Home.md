@@ -9,9 +9,9 @@ Pushed to master on 4/26/2016.  Updates contains two changes to the data models 
 * Exit from the mongo shell
 * Run: npm run-script db-fill 
 
-* If you haven't added extra things to the safe-rest mongodb, or you don't mind any added data to be deleted, it's probably best to just drop the entire safe database instead of individually dropping collections: 
-1. use safe
-2. db.runCommand( { dropDatabase: 1 } )
+If you haven't added extra things to the safe-rest mongodb, or you don't mind any added data to be deleted, it's probably best to just drop the entire safe database instead of individually dropping collections: 
+* use safe
+* db.runCommand( { dropDatabase: 1 } )
 
 This release may break the current functionality related to "fields".  To get fields for a datasource, you will now have to query that datasource, and grab the fields.  Instead of doing GET /sources/:sourceId/fields, you will have to do GET /sources/:sourceId, which will return json that contains a "fields" array.  If this doesn't work, and the GET /sources/:sourceId/fields method is needed, I'm open to adding that route back in (but left it out for consistency purposes)
 
