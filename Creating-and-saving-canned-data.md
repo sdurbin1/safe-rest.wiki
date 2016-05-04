@@ -17,4 +17,5 @@ Here are the collections we do want to add to the canned data set:
     analytics
     sources
     visualizationtypes
-    <actual data for the source> # This is stored in a table that has a name matching the _id field of the source table for which it cooresponds
+    <actual data for the source> 
+    # This is stored in a table that has a name matching the _id field of the source table for which it cooresponds
