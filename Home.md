@@ -1,3 +1,11 @@
+### Release Notes 5/9/2016
+
+IMPORTANT:  From now on, instead of starting safe-rest by running npm start, you will run:
+
+    node app.js
+
+Contains minor updates to the source data model (added a type attribute and a metadata attribute to source).  I added a "type" to each of our sources in the canned dataset.  To update, you can run the db-fill script. 
+
 ### Release Notes 4/26/2016
 
 Pushed to master on 4/26/2016.  Updates contains two changes to the data models which will require you to do some database cleanup.  Do the following after pulling:
