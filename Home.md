@@ -4,7 +4,7 @@ IMPORTANT:  From now on, instead of starting safe-rest by running npm start, you
 
     node app.js
 
-Contains minor updates to the source data model (added a type attribute and a metadata attribute to source).  I added a "type" to each of our sources in the canned dataset.  To update, you can run the db-fill script. 
+Also, this release contains minor updates to the source data model (added a type attribute and a metadata attribute).  I added a "type" to each of our sources in the canned dataset.  To update, you can run the db-fill script. 
 
 ### Release Notes 4/26/2016
 
