@@ -1,3 +1,9 @@
+### Release Notes 5/26/2016
+
+Unit tests have been added.  Before issuing a pull request, please make sure the unit tests still pass.  Also, get in the habit of adding a unit test anytime new functionality is added.  To run unit tests:
+
+    sudo mocha
+
 ### Release Notes 5/9/2016
 
 IMPORTANT:  From now on, instead of starting safe-rest by running npm start, you will run:
