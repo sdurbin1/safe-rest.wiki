@@ -1,6 +1,6 @@
 ### Release Notes 8/18/2016
 
-CAUTION! Currently, SSL auth isn't working through the browser (likely a cloud9 issue). I'm getting the error "ECONNRESET: Request could not be proxied!".  If you pull the latest version and get an error, this is probably why. To bypass ssl set sslmode=false in config.js.  (Although note, you won't be able to create, update, or delete dashboards without ssl enabled)
+CAUTION! Currently, SSL auth isn't working through the browser (likely a cloud9 issue). I'm getting the error "ECONNRESET: Request could not be proxied!".  If you pull the latest version and get an error, this is probably why. To bypass ssl, set sslmode=false in config.js.  (Although note, you won't be able to create, update, or delete dashboards without ssl enabled)
 
 safe-rest now performs ssl authentication on all requests. In order to interact with rest through the command-line, pass in certs like so:
 
