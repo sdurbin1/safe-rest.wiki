@@ -1,10 +1,12 @@
 ### Release Notes 8/18/2016
 
+CAUTION! Currently, SSL auth isn't working through the browser (likely a cloud9 issue). If you pull the latest version and get an error, this is probably why. To bypass ssl set sslmode=false in config.js.  (Although note, you won't be able to create, update, or delete dashboards without ssl enabled)
+
 safe-rest now performs ssl authentication on all requests. In order to interact with rest through the command-line, pass in certs like so:
 
     curl https://localhost:8080/dashboards --cacert ssl/ca.pem --cert ssl/client.pem --key ssl/client.key
 
-In order to authenticate through a browser, load the file ssl/client.p12 into your browser. The password is "password"
+In order to authenticate through a browser, load the file ssl/client.p12 into your browser. The password is "password" (This isn't working in c9 right now!)
 
 In order to create, update, or delete dashboards, you must be an admin. To grant admin to the "client.p12" user, run the script: 
 
