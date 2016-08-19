@@ -1,6 +1,6 @@
 ### Release Notes 8/18/2016
 
-safe-rest now require ssl authentication for all requests. In order to interact with rest through the command-line, pass in certs like so:
+safe-rest now performs ssl authentication on all requests. In order to interact with rest through the command-line, pass in certs like so:
 
     curl https://localhost:8080/dashboards --cacert ssl/ca.pem --cert ssl/client.pem --key ssl/client.key
 
