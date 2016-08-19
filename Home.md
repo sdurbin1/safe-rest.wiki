@@ -1,3 +1,15 @@
+### Release Notes 8/18/2016
+
+safe-rest now require ssl authentication for all requests. In order to interact with rest through the command-line, pass in certs like so:
+
+    curl https://localhost:8080/dashboards --cacert ssl/ca.pem --cert ssl/client.pem --key ssl/client.key
+
+In order to authenticate through a browser, load the file ssl/client.p12 into your browser. The password is "password"
+
+In order to create, update, or delete dashboards, you must be an admin. To grant admin to the "client.p12" user, run the script: 
+
+    ./scripts/grantAdmin.sh client
+
 ### Release Notes 5/26/2016
 
 Unit tests have been added.  Before issuing a pull request, please make sure the unit tests still pass.  Also, get in the habit of adding a unit test anytime new functionality is added.  To run unit tests:
