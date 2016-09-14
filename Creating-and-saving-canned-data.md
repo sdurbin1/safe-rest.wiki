@@ -1,6 +1,6 @@
 Currently, we have a set of data used to seed our database. This data is stored in data/safe. Each collection is stored in a separate json file. Here are the scripts that are used to manage that seed data:
 
-Remove all collections from database:
+Drop database:
 
     ./scripts/db/dropDb.sh <DB NAME> 
 
